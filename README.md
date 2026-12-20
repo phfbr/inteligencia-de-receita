@@ -105,8 +105,6 @@ A reconciliação SQL de referência para a primeira página do Power BI registr
 
 Esses resultados comprovam a consistência das consultas e cargas nos escopos testados; não substituem a conferência da equivalência entre os valores exibidos no Power BI e as referências SQL.
 
-A revisão dos dashboards foi informada como concluída, mas o registro formal dessa conferência deve ser incorporado às evidências antes de declarar aprovação documental completa.
-
 **Evidências:**
 
 - [Validação analítica](docs/qualidade/etapa5_validacao_analitica.md)

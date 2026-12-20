@@ -1,1 +1,2 @@
-# Dependências Python serão definidas após o planejamento técnico.
+# Os scripts Python e os testes deste projeto usam apenas a biblioteca padrão do Python.
+# Não há dependências externas a instalar.
