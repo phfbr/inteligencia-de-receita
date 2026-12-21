@@ -13,6 +13,11 @@ venv/
 data/bronze/*
 !data/bronze/.gitkeep
 
+# Never version the original Olist files or archives
+olist_*.csv
+product_category_name_translation.csv
+*.zip
+
 # Editor and operating-system files
 .vscode/
 .idea/

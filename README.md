@@ -9,6 +9,8 @@ A solução percorre o tratamento dos arquivos de origem, a organização em cam
 
 > **Nota de interpretação:** o título do projeto representa seu tema de negócio. Os dados disponíveis não permitem apurar, por si só, receita contábil, recebimento efetivo, custos, margem ou lucro. Valores de produtos, frete e pagamentos registrados são tratados como medidas distintas.
 
+> **Fonte dos dados:** Olist, via Kaggle. Créditos, licença e como obter os dados em [Fonte dos dados e licença](#fonte-dos-dados-e-licença).
+
 ## Tecnologias
 
 - **Python:** inventário, profiling, automação e verificações de qualidade.
@@ -252,6 +254,23 @@ A execução exige a configuração local protegida descrita na documentação t
 
 A reprodução completa das cargas deve seguir a sequência e os pré-requisitos registrados nos scripts e relatórios de cada etapa. Não é seguro executar cargas fora de ordem.
 
+## Fonte dos dados e licença
+
+Os dados vêm do **Brazilian E-Commerce Public Dataset by Olist**, publicado pela Olist no Kaggle: <https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce>. Os créditos são da **Olist**, que disponibilizou os dados.
+
+- **Licença:** a que consta no campo *License* da página do dataset no Kaggle. Consulte a página para a versão vigente antes de reutilizar qualquer material.
+- **Uso neste projeto:** educacional e de portfólio, sem finalidade comercial.
+- **Material derivado:** os resultados, tabelas e arquivos gerados a partir do dataset mantêm a atribuição à Olist e seguem os termos da licença original.
+- **Dados brutos:** os arquivos CSV originais **não estão neste repositório**. A pasta `data/bronze` é ignorada pelo Git, e o `.gitignore` bloqueia arquivos `olist_*.csv` e `.zip`.
+- **Arquivos em `docs/`:** alguns relatórios de validação e evidências trazem linhas derivadas do dataset (identificadores anonimizados pela própria Olist, datas e valores). Eles servem apenas para rastreabilidade das verificações.
+- **Sem vínculo:** este é um projeto independente, sem relação oficial com a Olist.
+
+### Como obter os dados para reproduzir
+
+1. Baixe o dataset na página do Kaggle acima (é preciso estar logado).
+2. Extraia os 9 arquivos CSV em `data/bronze/`: `olist_customers_dataset.csv`, `olist_geolocation_dataset.csv`, `olist_orders_dataset.csv`, `olist_order_items_dataset.csv`, `olist_order_payments_dataset.csv`, `olist_order_reviews_dataset.csv`, `olist_products_dataset.csv`, `olist_sellers_dataset.csv` e `product_category_name_translation.csv`.
+3. Rode `python scripts/profiling.py` para inventariar os arquivos e seguir o fluxo descrito em [Reprodução e rastreabilidade](#reprodução-e-rastreabilidade).
+
 ## Limitações conhecidas
 
 - A base representa uma **extração estática**; a estratégia atual de SKs e cargas não deve ser considerada pronta para atualização incremental sem revisão.
@@ -259,7 +278,7 @@ A reprodução completa das cargas deve seguir a sequência e os pré-requisitos
 - Há **303 pedidos comparáveis** com diferença absoluta superior a `0,01` entre pagamentos e soma de produtos mais frete. As diferenças foram preservadas, sem ajustes arbitrários ou atribuição de causa.
 - Existem **610 produtos sem categoria** e **13 referências de categoria sem tradução correspondente**.
 - Não há histórico de mudanças de status, comprovação de liquidação financeira nem dados suficientes para calcular custo, margem ou lucro.
-- A procedência exata, versão e condições de licenciamento dos arquivos utilizados precisam ser confirmadas antes de redistribuir os dados brutos.
+- A procedência exata e a versão dos arquivos utilizados não foram comprovadas. Por isso os dados brutos não são redistribuídos; veja [Fonte dos dados e licença](#fonte-dos-dados-e-licença).
 
 ## Documentação técnica
 
