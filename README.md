@@ -258,9 +258,9 @@ A reprodução completa das cargas deve seguir a sequência e os pré-requisitos
 
 Os dados vêm do **Brazilian E-Commerce Public Dataset by Olist**, publicado pela Olist no Kaggle: <https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce>. Os créditos são da **Olist**, que disponibilizou os dados.
 
-- **Licença:** a que consta no campo *License* da página do dataset no Kaggle. Consulte a página para a versão vigente antes de reutilizar qualquer material.
+- **Licença:** [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), conforme o campo *License* da página do dataset no Kaggle (consultado em 20/12/2026). Exige atribuição, proíbe uso comercial e obriga que adaptações usem a mesma licença.
 - **Uso neste projeto:** educacional e de portfólio, sem finalidade comercial.
-- **Material derivado:** os resultados, tabelas e arquivos gerados a partir do dataset mantêm a atribuição à Olist e seguem os termos da licença original.
+- **Material derivado:** tabelas, resultados e arquivos gerados a partir do dataset foram tratados e alterados por mim. Eles mantêm a atribuição à Olist e são disponibilizados sob a mesma licença, CC BY-NC-SA 4.0.
 - **Dados brutos:** os arquivos CSV originais **não estão neste repositório**. A pasta `data/bronze` é ignorada pelo Git, e o `.gitignore` bloqueia arquivos `olist_*.csv` e `.zip`.
 - **Arquivos em `docs/`:** alguns relatórios de validação e evidências trazem linhas derivadas do dataset (identificadores anonimizados pela própria Olist, datas e valores). Eles servem apenas para rastreabilidade das verificações.
 - **Sem vínculo:** este é um projeto independente, sem relação oficial com a Olist.
